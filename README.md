@@ -45,6 +45,7 @@
 </table>
 
 <sub align="center"><b>Estilo inspirado por Zelda — sem deixar o foco no código.</b></sub>
+<p align="center">🧚 <b>Navi</b>, a fada de Zelda, acompanha minha jornada de aprendizado e projetos.</p>
 
 ## Linguagens e ferramentas
 
@@ -56,17 +57,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git" />
-</p>
-
-## Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielCaramez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCaramez&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielCaramez&theme=tokyonight&hide_border=true" height="165" alt="Sequência de contribuições" />
 </p>
 
 ## Curiosidades
