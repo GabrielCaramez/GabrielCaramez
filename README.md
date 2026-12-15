@@ -45,7 +45,6 @@
 </table>
 
 <sub align="center"><b>Estilo inspirado por Zelda — sem deixar o foco no código.</b></sub>
-<p align="center">🧚 <b>Navi</b>, a fada de Zelda, acompanha minha jornada de aprendizado e projetos.</p>
 
 ## Linguagens e ferramentas
 
@@ -57,6 +56,23 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" alt="TypeScript" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git" />
+</p>
+
+## Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielCaramez&show_icons=true&theme=tokyonight&hide_border=true&hide=commits" alt="Estatísticas do GitHub, sem contagem de commits" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCaramez&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+## Pac-Man
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielCaramez/GabrielCaramez/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GabrielCaramez/GabrielCaramez/output/pacman-contribution-graph.svg">
+    <img alt="Gráfico de contribuições do GitHub em estilo Pac-Man" src="https://raw.githubusercontent.com/GabrielCaramez/GabrielCaramez/output/pacman-contribution-graph.svg">
+  </picture>
 </p>
 
 ## Curiosidades
