@@ -44,8 +44,6 @@
   </tr>
 </table>
 
-<sub align="center"><b>Estilo inspirado por Zelda — sem deixar o foco no código.</b></sub>
-
 ## Linguagens e ferramentas
 
 <p align="center">
