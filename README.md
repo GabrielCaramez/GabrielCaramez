@@ -1,80 +1,86 @@
-<!-- Banner topo com efeito animado -->
+<!-- Banner principal -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0052ff,00ffc3&height=200&section=header&text=Gabriel%20Caramez&fontSize=46&fontColor=fff&animation=fadeIn" alt="Gabriel Caramez Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0052ff,100:00ffc3&height=220&section=header&text=Gabriel%20Caramez&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%E2%80%A2%20Web%20%E2%80%A2%20Software%20Developer&descSize=18&descAlignY=58" alt="Gabriel Caramez - Software Developer" />
 </p>
 
-<!-- Gif animado de tecnologia -->
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" height="110" alt="Coding gif" />
-</p>
-
-<h3 align="center"><b>Bem-vindo ao meu perfil!</b></h3>
+<h3 align="center">Bem-vindo ao meu inventário de projetos! <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="32" alt="Coding" /></h3>
 
 <p align="center">
-  Bacharelando em Ciência da Computação no CEUB <br>
-  Graduado em Análise e Desenvolvimento de Sistemas (SENAC) <br>
-  Focado em desenvolvimento web, backend e aprendizado contínuo
+  Bacharelando em <b>Ciência da Computação</b> no CEUB<br>
+  Graduado em <b>Análise e Desenvolvimento de Sistemas</b> pelo SENAC<br>
+  Construindo soluções com foco em backend, web e aprendizado contínuo
 </p>
 
-<!-- Badges organizados (agora apenas imagens, sem links) -->
-<p align="center" style="margin-bottom: 10px;">
-  <img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</p>
-
-<!-- Digitação animada -->
 <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&multiline=true&width=435&height=60&lines=Transformando+ideias+em+c%C3%B3digo+;Explorando+novas+tecnologias" alt="Typing SVG" /></a>
+  <a href="https://github.com/GabrielCaramez">
+    <img src="https://img.shields.io/badge/GitHub-GabrielCaramez-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <img src="https://img.shields.io/badge/Open%20to-Learning%20%26%20Collaboration-0052ff?style=for-the-badge&logo=github&logoColor=white" alt="Open to learning and collaboration" />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=00FFC3&center=true&vCenter=true&width=520&height=55&lines=Transformando+ideias+em+c%C3%B3digo;Aprendendo+uma+skill+por+vez;Cada+bug+%C3%A9+uma+nova+aventura" alt="Typing SVG" />
+  </a>
 </p>
 
 ---
 
 ## Sobre mim
 
-- Bacharelando em Ciência da Computação no CEUB
-- Graduado em Análise e Desenvolvimento de Sistemas (SENAC)
-- Entusiasta de lógica, web e desafios de programação
-- Curto solucionar problemas reais usando tecnologia
+- Bacharelado em Ciência da Computação no CEUB
+- Graduado em Análise e Desenvolvimento de Sistemas pelo SENAC
+- Interesse em desenvolvimento web, backend e engenharia de software
+- Motivado por desafios de lógica e por resolver problemas reais
+- Sempre buscando aprender novas tecnologias e colaborar em projetos
 
----
+## Mapa da minha jornada
 
-## Linguagens e Ferramentas
+<table align="center">
+  <tr>
+    <td align="center"><b>Força</b><br><sub>Python, Java e lógica</sub></td>
+    <td align="center"><b>Sabedoria</b><br><sub>Web, dados e boas práticas</sub></td>
+    <td align="center"><b>Coragem</b><br><sub>Novos desafios e projetos</sub></td>
+  </tr>
+</table>
 
-<p align="center" style="margin-bottom: 20px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48px" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48px" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48px" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48px" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48px" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48px" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48px" alt="Git" />
+<sub align="center"><b>Estilo inspirado por Zelda — sem deixar o foco no código.</b></sub>
+
+## Linguagens e ferramentas
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" alt="Java" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" alt="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" alt="TypeScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" alt="Git" />
 </p>
-
----
 
 ## Estatísticas
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GabrielCaramez&theme=tokyonight&hide_border=true" height="158px" alt="Dias consecutivos de contribuição" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielCaramez&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielCaramez&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
 </p>
 
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=GabrielCaramez&theme=tokyonight&hide_border=true" height="165" alt="Sequência de contribuições" />
+</p>
 
 ## Curiosidades
 
-- Sempre aberto a novas ideias e colaborações
 - Fã de desafios de lógica e raciocínio
-- Gosto de estudar novas linguagens e tendências em tecnologia
-- Meu objetivo é transformar problemas complexos em soluções inteligentes
+- Sempre disposto a estudar uma linguagem ou tendência nova
+- Curioso por produtos que transformam problemas complexos em soluções simples
+- Aberto a ideias, colaboração e feedback
 
 ---
 
+<p align="center"><b>Missão atual:</b> evoluir como desenvolvedor e ajudar a construir coisas úteis.</p>
+<p align="center"><b>It’s dangerous to code alone. Take this repository! 🗡️</b></p>
 
-<!-- Footer GIF funcional e sempre online -->
 <p align="center">
-  <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" height="85" alt="Footer gif" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0052ff,100:00ffc3&height=120&section=footer" alt="Footer" />
 </p>
-
----
-
-<p align="center"><b>Sinta-se à vontade para explorar, contribuir ou entrar em contato.</b></p>
